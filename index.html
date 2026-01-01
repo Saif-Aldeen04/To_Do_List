@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta data for website -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do List</title>
+    <link rel="icon" href="img/icon.svg">
+
+    <!-- CSS, JavaScript and other files -->
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="icomoon/style.css">
+</head>
+<body>
+
+    <!-- The Header of the website -->
+    <h1>To Do List</h1>
+
+    <section id="list"> 
+        <!-- Default Card number 1 -->
+        <div class="task">
+            <span class="icon-star icon"></span>
+            <p class="task-text">Task 1</p>
+            <div>
+                <span class="icon-trash icon"></span>
+                <span class="icon-angry2 icon"></span>
+                <span class="icon-heart icon dn"></span>
+            </div>
+        </div>
+
+        <!-- Default Card number 2 -->
+        <div class="task">
+            <span class="icon-star icon"></span>
+            <p class="task-text">Task 2</p>
+            <div>
+                <span class="icon-trash icon"></span>
+                <span class="icon-angry2 icon"></span>
+                <span class="icon-heart icon dn"></span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Label for the input item -->
+    <h2>What is the next task?</h2>
+
+    <!-- The form where you enter the task that you want do -->
+    <form>
+        <input type="text" placeholder="Enter your task" id="taskName">
+        <button class="icon-cloud-upload"></button>
+    </form>
+</body>
+</html>
